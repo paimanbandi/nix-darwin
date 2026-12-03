@@ -8,7 +8,7 @@ export PUPPETEER_EXECUTABLE_PATH="/Applications/Google Chrome.app/Contents/MacOS
 export DOCKER_HOST="unix:///Users/paiman/.colima/default/docker.sock"
 export MAESTRO_BIN="$HOME/.maestro/bin"
 export ANDROID_HOME=$HOME/Library/Android/sdk
-export PATH="$HOME/Applications/nvim-macos-arm64/bin:/run/current-system/sw/bin:$FLUTTER_HOME/bin:$CARGO_HOME/bin:$MAESTRO_BIN:$ANDROID_HOME/platform-tools:$ANDROID_HOME/tools:$PATH"
+export PATH="$HOME/Applications/nvim-macos-arm64/bin:/run/current-system/sw/bin:$FLUTTER_HOME/bin:$CARGO_HOME/bin:$MAESTRO_BIN:$ANDROID_HOME/platform-tools:$ANDROID_HOME/tools:$ANDROID_HOME/emulator:$PATH"
 
 eval "$(/opt/homebrew/bin/brew shellenv)"
 eval "$(starship init zsh)"
