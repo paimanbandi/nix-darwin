@@ -6,7 +6,6 @@
     brews = [
       "cocoapods"
       "libimobiledevice"
-      "usbmuxd"
       "ideviceinstaller"
       "nuclei"
       "subfinder"
